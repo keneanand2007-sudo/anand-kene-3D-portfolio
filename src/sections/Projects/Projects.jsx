@@ -9,7 +9,7 @@ function Projects() {
   return (
     <section id="projects-section"
       ref={containerRef}
-      className="min-h-screen flex flex-col items-center justify-center text-center px-6 py-24"
+      className="min-h-screen flex flex-col items-center justify-center text-center px-6 py-24 pointer-events-none"
     >
       <p className="reveal font-body text-xs tracking-widest uppercase text-text-secondary">
         CHAPTER 06 — CREATION
@@ -20,7 +20,7 @@ function Projects() {
       </h2>
 
       {projects.length > 0 ? (
-        <div className="mt-14 grid grid-cols-1 sm:grid-cols-2 gap-8 max-w-4xl w-full">
+        <div className="mt-14 grid grid-cols-1 sm:grid-cols-2 gap-8 max-w-4xl w-full pointer-events-auto">
           {projects.map((project, i) => (
             <div
               key={project.title}
